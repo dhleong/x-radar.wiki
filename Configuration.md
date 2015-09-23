@@ -51,6 +51,12 @@ but here are some that you can specify in your profile:
 ; Smoothing value for rendering
 #set/smoothing 3
 
-; Airports you want to handle for arrivals and departures
-#set/fields {:arrive ["KLGA"] :depart ["KLGA"]}
+; import aliases from VRC-style alias file
+#set/alias-file "~/VRC/ZNY_ALIAS.txt"
+
+; Airports you want to handle for arrivals and departures.
+;  The formatting is flexible, and is the same for both.
+;  These are just a couple examles
+#set/arrivals [KLGA]
+#set/departures (KLGA)
 ```
