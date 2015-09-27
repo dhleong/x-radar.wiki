@@ -54,6 +54,11 @@ but here are some that you can specify in your profile:
 ; import aliases from VRC-style alias file
 #set/alias-file "~/VRC/ZNY_ALIAS.txt"
 
+; atis-maker; supports VRC-style alias vars and functions
+; Each line of the ATIS should be a separate string; this example
+;  would produce a three-line ATIS.
+#set/atis ["$radioname()" "Serving LGA" "Feedback at http://nyartcc.org/feedback"]
+
 ; Airports you want to handle for arrivals and departures.
 ;  The formatting is flexible, and is the same for both.
 ;  These are just a couple examles
